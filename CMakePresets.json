@@ -58,7 +58,8 @@
       "inherits": "linux-base",
       "toolchainFile": "${sourceDir}/cmake/toolchain-linux-aarch64.cmake",
       "cacheVariables": {
-        "CMAKE_BUILD_TYPE": "Release"
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": null
       },
       "condition": {
         "type": "equals",
@@ -112,19 +113,29 @@
       "name": "linux-x86_64-release",
       "displayName": "Linux x86_64 Packages",
       "configurePreset": "linux-x86_64-release",
-      "generators": ["TGZ", "DEB", "RPM"]
+      "generators": [
+        "TGZ",
+        "DEB",
+        "RPM"
+      ]
     },
     {
       "name": "linux-aarch64-release",
       "displayName": "Linux aarch64 Packages",
       "configurePreset": "linux-aarch64-release",
-      "generators": ["TGZ", "DEB", "RPM"]
+      "generators": [
+        "TGZ",
+        "DEB",
+        "RPM"
+      ]
     },
     {
       "name": "windows-x86_64-release",
       "displayName": "Windows x86_64 Packages",
       "configurePreset": "windows-x86_64-release",
-      "generators": ["ZIP"]
+      "generators": [
+        "ZIP"
+      ]
     }
   ]
 }
